@@ -72,11 +72,7 @@ API       ↓
 
 ## 环境变量配置
 
-复制示例配置并编辑：
-
-```bash
-cp .env.example .env
-```
+在项目根目录创建 `.env` 文件，按以下说明填入配置（`.env` 不会提交到 Git）：
 
 ### 必填项
 
@@ -141,8 +137,7 @@ cd code-review
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
-copy .env.example .env
-# 编辑 .env 填入配置
+# 创建 .env 并填入配置（见上文环境变量说明）
 python run.py
 ```
 
@@ -153,8 +148,7 @@ cd code-review
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env
-# 编辑 .env 填入配置
+# 创建 .env 并填入配置（见上文环境变量说明）
 python run.py
 ```
 
@@ -545,4 +539,3 @@ sudo journalctl -u code-review -f
 ## 相关文档
 
 - [README.md](../README.md) — 项目介绍与快速开始
-- [.env.example](../.env.example) — 环境变量模板
