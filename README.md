@@ -45,10 +45,7 @@ pip install -r requirements.txt
 
 ### 2. 配置环境变量
 
-```bash
-cp .env.example .env
-# 编辑 .env 填入你的配置
-```
+在项目根目录创建 `.env` 文件，参考下方变量表填入配置（`.env` 不会提交到 Git）：
 
 | 变量 | 说明 |
 |------|------|
@@ -148,7 +145,6 @@ code-review/
 ├── docs/
 │   └── DEPLOY.md            # 部署文档
 ├── requirements.txt
-├── .env.example
 ├── Dockerfile
 └── run.py
 ```
